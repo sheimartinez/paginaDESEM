@@ -264,3 +264,30 @@ body {
         margin: 0 auto;
     }
 }
+
+@media (min-width: 1000px) {
+    .seccion {
+        max-width: 1160px;
+        padding: 48px 32px;
+        text-align: left;
+    }
+
+    .seccion > p {
+        max-width: 800px;
+    }
+
+    .presentacion-luciernagas {
+        display: flex;
+        align-items: center;
+        gap: 32px;
+    }
+
+    .presentacion-luciernagas > div {
+        flex: 1;
+        min-width: 0;
+    }
+
+    .presentacion-luciernagas #carrusel-luciernagas {
+        margin: 0;
+    }
+}
