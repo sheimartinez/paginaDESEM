@@ -171,7 +171,7 @@ body {
     color: #ffe08a;
 }
 
-/* Tarjetas sobre los destellos */
+/* Tarjetas */
 .tarjetas {
     display: flex;
     flex-wrap: wrap;
