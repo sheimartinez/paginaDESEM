@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Busco tu luz</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header class="portada" id="inicio">
+        <video class="portada-video" autoplay muted loop playsinline aria-hidden="true">
+            <source src="videos/portada.mp4" type="video/mp4">
+        </video>
+        <div class="portada-capa" aria-hidden="true"></div>
+
+        <div class="portada-texto">
+            <h1>Busco tu luz</h1>
+            <p>Cada noche, algunas luces se están apagando</p>
+        </div>
+    </header>
+
+    <nav class="barra-menu" aria-label="Navegación principal">
+        <a class="marca" href="#inicio">Busco tu luz</a>
+        
+        <button class="boton-menu" id="boton-menu" type="button">
+            <i class="fa-solid fa-bars"></i>
+        </button>
+        
+        <ul class="enlaces-menu" id="menu-principal" hidden>
+            <li><a href="#inicio">Inicio</a></li>
+            <li><a href="#proyecto">¿Por qué Busco tu luz?</a></li>
+            <li><a href="#luciernagas">Artículos</a></li>
+            <li><a href="#ayudar">Cómo ayudar</a></li>
+        </ul>
+    </nav>
+
+    <main class="contenido">
+        <section id="proyecto" class="seccion">
+            <h2>¿Por qué Busco tu luz?</h2>
+            <p>
+                «Busco tu luz» nace de una preocupación junto a una pregunta: ¿Cuándo fue la última vez que vimos una luciérnaga?<br>
+                Este proyecto busca concientizar sobre la contaminación lumínica, cómo cambia la noche de los animales que viven en ella y la desaparición silenciosa de animales que antes veíamos como parte normal de nuestras noches de verano.
+            </p>
+            
+            <p>
+                Cuando dejamos de ver luciérnagas en un lugar, vale la pena preguntarnos qué cambió ahí: si ellas se apagan, algo en nuestro entorno está fallando.<br> Por ello son el punto de partida para conocer otras amenazas a la fauna, como la pérdida de hábitat, 
+                y descubrir qué podemos hacer para cuidar los lugares donde viven y seguir disfrutando de la naturaleza y sus maravillas.
+            </p>
+        </section>
+        
+        <section id="luciernagas" class="seccion">
+            <h2>Artículos</h2>
+            
+            <h3>Quiénes son y su lenguaje de luz</h3>
+            
+            <p>
+                Las luciérnagas no son moscas ni "bichitos de luz": son escarabajos y existen más de 2000 especies en el mundo.<br> 
+                Muchas producen su propia luz, algo que se llama bioluminiscencia. En varias especies, los destellos
+                sirven para encontrar pareja: una luciérnaga emite una señal y otra puede responder.
+            </p>
+            
+            <img class="foto-luciernaga" src="imagenes/luciernaga.jpg" alt="Luciérnaga de la especie Photinus pyralis vista de cerca">
+
+            <div class="tarjetas">
+                <div class="tarjeta">
+                    <h3>La primera señal</h3>
+                    <p>
+                        Cada especie tiene su patrón de destellos. En muchas especies, los machos vuelan emitiendo destellos que funcionan como señales y las hembras responden desde el suelo.
+                        El número de destellos y las pausas entre ellos forman un patrón.
+                    </p>
+                </div>
+
+                <div class="tarjeta">
+                    <h4>Rápido = interés</h4>
+                    <p>
+                        En algunas especies, los machos emiten destellos cortos y repetidos mientras vuelan para llamar la atención.
+                    </p>
+                </div>
+                
+                <div class="tarjeta">
+                    <h4>La respuesta</h4>
+                    <p>
+                        Si una hembra reconoce la señal, puede responder con otro destello el cual es lento, con pausas medidas a su propio ritmo.
+                    </p>
+                </div>
+
+                <div class="tarjeta">
+                    <h4>Sincronía</h4>
+                    <p>
+                        En algunas especies del sudeste asiático, miles de luciérnagas pueden parpadear al mismo tiempo.
+                    </p>
+                </div>
+            </div>
+
+            <h3>¿Por qué se están apagando?</h3>
+            <div class="tarjetas">
+                <div class="tarjeta">
+                    <p>
+                        La contaminación lumínica aparece cuando usamos luz artificial de noche
+                        en exceso o cuando esa luz llega a lugares donde no hace falta.
+                        Puede venir de faroles, carteles, edificios o focos de jardines.
+                    </p>
+                </div>
+            </div>
+            
+            <div class="tarjetas">
+                <div class="tarjeta">
+                    <h4>¿Cómo se forma el resplandor del cielo?</h4>
+                    <p>
+                        Parte de la luz sale directamente hacia arriba y otra parte rebota en el suelo y en los edificios. 
+                        Al llegar a la atmósfera, esa luz se dispersa en distintas direcciones. Así se forma el resplandor que se ve sobre las ciudades por la noche.
+                    </p>
+                </div>
+
+                <div class="tarjeta">
+                    <h4>¿Qué les pasa a las luciérnagas?</h4>
+                    <p>
+                        Un foco cercano puede hacer que los destellos se distingan menos.
+                        En las especies que usan esas señales para encontrar pareja, eso puede dificultar el encuentro. La pérdida de lugares donde viven y el uso de pesticidas también son amenazas.
+                    </p>
+                </div>
+            </div>
+            <br>
+
+            <div class="tarjetas">
+                <div class="tarjeta">
+                    <p class="numero-dato">≈ 2 % por año</p>
+                    <p>
+                        Entre 2012 y 2016, la superficie terrestre iluminada artificialmente al aire libre aumentó un 2,2 % por año,
+                        según mediciones satelitales.
+                    </p>
+                </div>
+                
+                <div class="tarjeta">
+                    <p class="numero-dato">83 %</p>
+                    <p>
+                        Un estudio publicado en 2016 estimó que alrededor del 83 % de la población mundial vive bajo cielos con contaminación
+                        lumínica. En Europa y Estados Unidos, la proporción supera el 99 %.
+                    </p>
+                </div>
+            </div>
+            <br><br>
+            <h3>¿Qué muestran los estudios?</h3>
+            
+            <div class="tarjetas">
+                <div class="tarjeta">
+                    <h4>Essex, Inglaterra</h4>
+                    <p class="numero-dato">≈ 3,5 % menos por año</p>
+                    <p>
+                        Entre 2001 y 2018, en 19 sitios de Essex, los conteos de hembras luminosas de <em>Lampyris noctiluca</em>
+                        disminuyeron en promedio alrededor de un 3,5 % por año.
+                    </p>
+                </div>
+                
+                <div class="tarjeta">
+                    <h4>Estados Unidos y Canadá</h4>
+                    <p class="numero-dato">18 de 132</p>
+                    <div class="barra-dato">
+                        <div class="parte-dorada"></div>
+                    </div>
+                    <p>
+                        Alrededor del 14 % de las especies y subespecies evaluadas quedaron en una categoría de amenaza. La parte dorada
+                        de la barra representa ese porcentaje.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <section id="otras-especies" class="seccion">
+            <h2>No son las únicas</h2>
+            
+            <p>
+                Las luciérnagas son solo un ejemplo. La contaminación, tanto la lumínica como la química y la de gases, afecta a toda la vida 
+                nocturna y al clima del que dependemos.
+            </p>
+            
+            <div class="tarjetas">
+                <div class="tarjeta">
+                    <h3>🐢 Las tortugas marinas</h3>
+                    <p>
+                        Cuando salen del nido, las crías de tortuga marina usan señales de luz para orientarse hacia el mar.
+                        Las luces de calles y edificios cerca de la playa pueden desorientarlas y hacer que se alejen del agua, 
+                        lo que puede provocar un mayor riesgo de depredación y las obliga a permanecer en un entorno donde no están adaptadas para sobrevivir.
+                    </p>
+                </div>
+
+                <div class="tarjeta">
+                    <h3>🐦 Aves migratorias</h3>
+                    <p>
+                        Muchas aves al migrar se guían por estrellas y se desvían o terminan chocando contra edificios o carteles iluminados.
+                    </p>
+                </div>
+
+                <div class="tarjeta">
+                    <h3>🦋 Polillas e insectos</h3>
+                    <p>
+                        La contaminación lumínica desorienta a gran parte de insectos nocturnos, alterando sus ciclos naturales desorientándolos y reduciendo drásticamente su supervivencia, 
+                        actividad y capacidad de polinizar. 
+                    </p>
+                </div>
+
+                <div class="tarjeta">
+                    <h3>🦇 Murciélagos y anfibios</h3>
+                    <p>
+                        Afecta gravemente alterando su comportamiento y se han identificado 251 genes de los murciélagos que presentan modificaciones debido a la contaminación lumínica, 
+                        afectando su capacidad de respuesta y capacidad de reparación celular, lo que podría comprometer la resistencia de estas especies y afectar su supervivencia a largo plazo.
+                    </p>
+                </div>
+            </div>
+
+            <h3>La energía detrás de las luces</h3>
+            <div class="tarjetas">
+                <div class="tarjeta">
+                    <p>
+                        Los faroles, los carteles y las luces de los edificios consumen electricidad. Si esa electricidad se genera quemando carbón, gas o petróleo, se libera dióxido de carbono, que contribuye al calentamiento global.
+                        En 2024, la iluminación de edificios y espacios exteriores representó alrededor del 8 % de la demanda mundial de electricidad, sin contar la iluminación industrial ni la agrícola.
+                    </p>
+                </div>
+            </div>
+
+            <h3>Qué pasa con las pilas usadas</h3>
+            <div class="tarjetas">
+                <div class="tarjeta">
+                    <p>
+                        Las linternas y algunas luces portátiles usan pilas o baterías. Fabricarlas requiere materias primas, y desecharlas de forma incorrecta puede dañar el ambiente. Las baterías de ion-litio también pueden provocar incendios si se dañan durante la recolección de residuos.
+                    </p>
+                </div>
+            </div>
+
+            <h3>Del calentamiento al riesgo de incendios</h3>
+            <div class="tarjetas">
+                <div class="tarjeta">
+                    <p>
+                        En algunas regiones, el calentamiento favorece condiciones de calor y vuelven más frecuentes las sequías y los incencios forestales, destruyendo el hábitat de miles de especies. 
+                        Un incendio severo puede cambiar la vegetación y reducir los lugares donde los animales se refugian o buscan alimento. Hoy la UICN advierte que una gran parte de los insectos, anfibios y aves del mundo están amenazados.
+                    </p>
+                </div>
+            </div>
+
+        </section>
+        
+        <section id="ayudar" class="seccion">
+            <h2>Cómo ayudar</h2>
+            <p>
+                Podemos cuidar la noche y los lugares donde viven las luciérnagas con decisiones que tomamos en casa, en el barrio y cuando salimos a la naturaleza.
+            </p>
+
+            <div class="tarjetas">
+                <div class="tarjeta">
+                    <h3>Iluminá solo donde haga falta</h3>
+                    <p>
+                        Apagá las luces exteriores que no estés usando. Si necesitás iluminar una entrada o un camino, orientá el foco hacia el suelo. También podés proponerlo en tus entornos diarios.
+                    </p>
+                </div>
+                
+                <div class="tarjeta">
+                    <h3>Cuidá el lugar donde viven</h3>
+                    <p>
+                        Si salís a observar luciérnagas, quedate en los senderos, evitá el flash y dejalas en su ambiente.
+                    </p>
+                </div>
+                
+                <div class="tarjeta">
+                    <h3>Separá las pilas y los residuos</h3>
+                    <p>
+                        Llevate tus residuos cuando visites un espacio natural. En casa, separá las pilas usadas y buscá un punto de entrega que acepte ese tipo de residuo.
+                    </p>
+                </div>
+                
+                <div class="tarjeta">
+                    <h3>Ayudá a prevenir incendios</h3>
+                    <p>
+                        Respetá las prohibiciones de hacer fuego. Si está permitido, usá únicamente un lugar habilitado y asegurate de que el 
+                        fogón quede completamente apagado antes de irte.
+                    </p>
+                </div>
+            </div>
+            
+            <p>
+                La próxima vez que prendas una luz afuera, pensá qué necesitás iluminar y qué puede quedar a oscuras. 
+                Para nosotros es una decisión cotidiana pero para muchas luciérnagas, esa oscuridad es parte de su hogar.
+            </p>
+            <br>
+            
+            <div class="cierre">
+                <h2>Cuidarlos a ellos es una forma de cuidarnos a todos.</h2>
+                <p>
+                    <strong>¡No dejemos que los seres más inocentes paguen las consecuencias de nuestras acciones!</strong>
+                </p>
+            </div>
+        </section>
+    </main>
+    <script src="script.js"></script>
+</body>
+</html>
