@@ -129,12 +129,14 @@ body {
 .contenido {
     background-color: #0b1521;
     color: #f5f0dc;
+    padding-top: 32px;
 }
 
 .seccion {
     max-width: 800px;
     margin: 0 auto;
     padding: 48px 24px;
+    text-align: center;
 }
 
 .seccion h2 {
@@ -220,4 +222,34 @@ body {
 .cierre {
     text-align: center;
     margin-top: 40px;
+    padding: 24px 16px;
+    border-top: 1px solid #ffe08a;
+}
+
+.cierre h2 {
+    font-size: 26px;
+    margin-bottom: 12px;
+}
+
+#proyecto {
+    background-color: #142434;
+    border-radius: 12px;
+}
+
+#proyecto h2 {
+    margin-bottom: 12px;
+}
+
+#carrusel-luciernagas {
+    max-width: 480px;
+    margin: 0 auto;
+}
+
+#carrusel-luciernagas img {
+    display: block;
+    width: 100%;
+    height: 260px;
+    object-fit: contain;
+    background-color: #142434;
+    border-radius: 8px;
 }
